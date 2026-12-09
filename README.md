@@ -32,28 +32,29 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-07 by Central Bank of Trinidad and Tobago — 18 rates. Updated 2026-12-08.</summary>
+<summary>Table as text: published 2026-12-08 by Central Bank of Trinidad and Tobago — 19 rates. Updated 2026-12-09.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| BBD | TTD | buy | 2.8023 |
-| BBD | TTD | sell | 3.6846 |
-| CAD | TTD | buy | 4.76 |
-| CAD | TTD | sell | 5.2633 |
-| EUR | TTD | buy | 7.3085 |
-| EUR | TTD | sell | 8.6154 |
-| GBP | TTD | buy | 8.7486 |
-| GBP | TTD | sell | 9.3945 |
+| BBD | TTD | buy | 3.1465 |
+| BBD | TTD | sell | 3.641 |
+| CAD | TTD | buy | 4.7503 |
+| CAD | TTD | sell | 5.1376 |
+| CHF | TTD | buy | 7.942 |
+| EUR | TTD | buy | 8.0726 |
+| EUR | TTD | sell | 8.232 |
+| GBP | TTD | buy | 8.2826 |
+| GBP | TTD | sell | 9.4603 |
 | GYD | TTD | buy | 0.0312 |
-| GYD | TTD | sell | 0.0325 |
+| GYD | TTD | sell | 0.0324 |
 | JMD | TTD | buy | 0.0411 |
-| JMD | TTD | sell | 0.0429 |
-| JPY | TTD | buy | 0.0418 |
-| JPY | TTD | sell | 0.0424 |
-| USD | TTD | buy | 6.7032 |
-| USD | TTD | sell | 6.7937 |
-| XCD | TTD | buy | 2.3735 |
-| XCD | TTD | sell | 2.6187 |
+| JMD | TTD | sell | 0.0427 |
+| JPY | TTD | buy | 0.0417 |
+| JPY | TTD | sell | 0.045 |
+| USD | TTD | buy | 6.7095 |
+| USD | TTD | sell | 6.7729 |
+| XCD | TTD | buy | 2.3656 |
+| XCD | TTD | sell | 2.6179 |
 
 </details>
 
